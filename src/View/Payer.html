@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Payer - E-Wallet</title>
+    <link rel="stylesheet" href="/src/css/Payer.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Payer</h2>
+
+    <form class="form-card">
+        <label>Nom du marchand</label>
+        <input id="Nom" type="text" placeholder="Ex: Restaurant, Boutique..." required>
+
+        <label>Montant (MAD)</label>
+        <input id="montant" type="number" placeholder="Ex: 150" required>
+
+
+        <button id="btn" type="submit">Confirmer le paiement</button>
+    </form>
+
+    <a href="dashboard.html" class="back">← Retour au tableau de bord</a>
+    <script src="/src/controller/Payer.js"></script>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Transférer - E-Wallet</title>
+    <link rel="stylesheet" href="/src/css/Transferer.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Transférer de l'argent</h2>
+
+    <form class="form-card">
+        <label>Nom du bénéficiaire</label>
+        <input id="Nom" type="text" placeholder="Ex: Ali, Sara..." required>
+
+        <label>Numéro / Identifiant</label>
+        <input id="rib" type="text" placeholder="Ex: 06XXXXXXXX" required>
+
+        <label>Montant (MAD)</label>
+        <input id="montant" type="number" placeholder="Ex: 500" required>
+
+        <button id="btnEnv" type="submit">Envoyer</button>
+    </form>
+
+    <a href="dashboard.html" class="back">← Retour au tableau de bord</a>
+    <script type="module" src="/src/controller/Transferer.js"> </script>
+</div>
+
+</body>
+</html>

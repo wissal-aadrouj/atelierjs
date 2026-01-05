@@ -56,5 +56,9 @@ btntrans.addEventListener("click",()=>{
 payer.addEventListener("click",()=>{
     window.location.href="/src/View/Payer.html";
 });
+
+recharger.addEventListener("click",()=>{
+    window.location.href="/src/View/Recharger.html";
+});
  
 

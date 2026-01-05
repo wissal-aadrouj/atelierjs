@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Payer - E-Wallet</title>
+    <link rel="stylesheet" href="/src/css/Payer.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Recharger</h2>
+
+    <form class="form-card">
+        <label> Source de rechargement</label>
+        <input id="Nom" type="text" placeholder="Crypto Paypal..." required>
+
+        <label>Montant (MAD)</label>
+        <input id="montant" type="number" placeholder="Ex: 150" required>
+
+
+        <button id="btn">Confirmer le rechargement</button>
+    </form>
+
+    <a href="dashboard.html" class="back">← Retour au tableau de bord</a>
+    <script type="module" src="/src/controller/recharger.js"></script>
+</div>
+
+</body>
+</html>
